@@ -1,2 +1,30 @@
-# tars-releases
-Tars for Windows - installers and updates
+# Tars برای ویندوز
+
+تارس، Claude و Codex/ChatGPT را روی ویندوز به [tars.chat](https://tars.chat) وصل می‌کند.
+
+## نصب
+
+1. **[دانلود TarsSetup.exe](https://github.com/amirmohammadseyedi/tars-releases/releases/latest/download/TarsSetup.exe)** (همیشه آخرین نسخه)
+2. فایل دانلودشده را اجرا کن.
+3. اگر ویندوز پیام آبی **«Windows protected your PC»** نشان داد، روی **More info** و بعد **Run anyway** بزن.
+   (این پیام برای برنامه‌های تازه منتشرشده طبیعی است.)
+4. مراحل نصب را با **Next** و در آخر **Finish** تمام کن؛ تارس باز می‌شود.
+5. در تارس برنامه‌های نصب‌شده شناسایی می‌شوند. کلید API تارس را وارد کن و اتصال ابزار دلخواه را روشن کن،
+   بعد آن برنامه را کامل ببند و دوباره باز کن.
+
+- نصب فقط برای کاربر فعلی است و دسترسی Admin لازم ندارد.
+- بعداً تارس را از منوی Start پیدا می‌کنی. وقتی پنجره را می‌بندی، کنار ساعت (System Tray) می‌ماند.
+
+## به‌روزرسانی
+
+خودکار است: تارس نسخهٔ جدید را خودش پیدا می‌کند و قبل از نصب می‌پرسد. تنظیمات و اطلاعاتت حفظ می‌شود.
+دستی: روی آیکن تارس کنار ساعت راست‌کلیک کن → **بررسی به‌روزرسانی**.
+
+## حذف
+
+Settings ویندوز → Apps → Installed apps → **Tars** → Uninstall.
+اتصال‌های تارس خاموش می‌شود و تنظیمات قبلی Claude و Codex برمی‌گردد.
+
+## همهٔ نسخه‌ها
+
+[صفحهٔ Releases](https://github.com/amirmohammadseyedi/tars-releases/releases)
